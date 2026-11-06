@@ -36,5 +36,6 @@ gemeinsam gepflegt.
 
 Kokontext gehört zur Ko-Familie von Digitalalchemisten:
 [Koprotokoll](https://github.com/enving/Koprotokoll),
-[Kodiktat](https://github.com/enving/kodiktat) und
-[KoBetriebssystem](https://github.com/enving/kobetriebssystem).
+[Kodiktat](https://github.com/enving/kodiktat),
+[KoBetriebssystem](https://github.com/enving/kobetriebssystem) und
+[Kokompass](https://github.com/enving/kokompass) (persönlicher Kompass, Vorlage).
