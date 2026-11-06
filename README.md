@@ -26,8 +26,9 @@ und kombinieren.
 
 ## Stand
 
-Die Sammlung ist im Aufbau. Die Bereiche beschreiben den vorgesehenen Umfang;
-konkrete Bundles, Implementierungen und geprüfte Vergleiche folgen.
+Die Sammlung ist im Aufbau. Ein erster [Werkzeugüberblick](methoden/werkzeuge.md)
+ordnet Composio, Yggy und weitere Kandidaten nach ihrer Aufgabe ein und schlägt
+Beispiele vor. Konkrete Bundles, Implementierungen und geprüfte Vergleiche folgen.
 Die frühere Bezeichnung „OKF Bundles“ geht in Kokontext auf. Die Inhalte werden hier
 gemeinsam gepflegt.
 

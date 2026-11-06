@@ -2,6 +2,9 @@
 
 Dieser Bereich ist für Beschreibungen und Vergleiche der Einbindungswege vorgesehen:
 
+Konkreter Einstieg: [Werkzeuge nach Aufgabe](werkzeuge.md), einschließlich
+Composio, Yggy, Nango, Graphiti/Zep, Haystack, Docling und Context7.
+
 - Dateien, Prompt-Kontext und vorab zusammengestellte Kontextpakete
 - Dokumentensuche (RAG), Volltextsuche und hybride Suche
 - Werkzeuge, APIs und MCP als Zugriff auf externe Quellen
