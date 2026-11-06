@@ -6,11 +6,14 @@ in Kokontext wurden diese Werkzeuge noch nicht integriert oder gegeneinander get
 
 ## Kandidaten nach Aufgabe
 
+Die Werkzeuge stehen als Optionen in der Sammlung. Yggy ist als eigenständige
+Kontextschicht aufgenommen; die Beispiele weiter unten sind mögliche Anwendungen.
+
 | Aufgabe | Kandidat und Primärquelle | Was er beiträgt | Was am eigenen Fall zu prüfen ist |
 |---|---|---|---|
 | Apps im Auftrag eines Nutzers abfragen und bedienen | [Composio](https://docs.composio.dev/docs/how-composio-works) | Werkzeugauswahl und verbundene Konten in einer Sitzung; Zugang auch über MCP | Kontoauswahl, erforderliche Rechte, Umfang und Herkunft der Ergebnisse |
 | Externe Daten synchronisieren und APIs anbinden | [Nango](https://github.com/NangoHQ/nango) | Authentifizierung, API-Proxy, Werkzeuge, Synchronisation und Webhooks | Änderungs- und Löschabgleich, Rechte im Zielindex, Betrieb der Synchronisation |
-| Unternehmenswissen als Graph bereitstellen | [Yggy](https://github.com/yggy-tech/yggy-sdk-go) | Dokumente, extrahierte Fakten, Entitäten, Abfragen und Chat über eine API | Quellenbelege, Aktualisierung, Widersprüche und Zugriff je Nutzer |
+| Unternehmenswissen als Graph bereitstellen | [Yggy (yggy.tech)](https://yggy.tech/), [SDK und API-Umfang](https://github.com/yggy-tech/yggy-sdk-go) | Dokumente, extrahierte Fakten, Entitäten, Abfragen und Chat über eine API | Quellenbelege, Aktualisierung, Widersprüche und Zugriff je Nutzer |
 | Zeitabhängige Beziehungen und Gedächtnis selbst bauen | [Graphiti](https://github.com/getzep/graphiti) | Kontextgraphen mit Herkunft und zeitlicher Gültigkeit; [Zep](https://www.getzep.com/platform/graphiti/) ist die verwaltete Plattform dazu | Eigener Betriebsaufwand, veraltete Fakten, Löschung und Zugriffstrennung |
 | Eine eigene Such- und Antwortpipeline zusammenstellen | [Haystack](https://docs.haystack.deepset.ai/docs/intro) | Komponenten für RAG, Suche, Werkzeuge und Agenten | Auffindbarkeit der Belege, Auswahl der Textstellen und Antwortqualität getrennt messen |
 | Dokumente für die weitere Verarbeitung aufbereiten | [Docling](https://docling-project.github.io/docling/) | Dokumentkonvertierung, Struktur, Tabellen und OCR | Lesereihenfolge, Tabellenwerte, fehlende Seiten und Rückverweis zum Original |
